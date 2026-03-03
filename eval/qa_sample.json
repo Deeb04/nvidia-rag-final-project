@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is the purpose of this document?",
+    "expected_page": 1,
+    "category": "general"
+  },
+  {
+    "question": "What are the main sections covered in this document?",
+    "expected_page": 1,
+    "category": "structure"
+  },
+  {
+    "question": "What specific requirements are mentioned?",
+    "expected_page": 1,
+    "category": "requirements"
+  },
+  {
+    "question": "What technologies or tools are discussed?",
+    "expected_page": 1,
+    "category": "technical"
+  },
+  {
+    "question": "Are there any constraints or limitations mentioned?",
+    "expected_page": 2,
+    "category": "constraints"
+  }
+]
